@@ -9,4 +9,4 @@ Following shows some hadoop commands:
 |hadoop fs -mkdir Dir|make a directory in HDFS|
 
 
-Hadoop consists of a number of mappers which reads data and generate a mapping between a key and a value (i.e. <key, value>)
+Hadoop consists of a number of mappers which reads data and generate a mapping between a key and a value (i.e. $<$key, value$>$)
