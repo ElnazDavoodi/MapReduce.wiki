@@ -6,4 +6,4 @@ The core Hadoop project consists of a way to store data, known as the Hadoop Dis
 
 **Hadoop Distributed File System (HDFS)**
 
-Files are stored in HDFS. When a file is uploaded into HDFS, it will be split into chunks, called *''block''*.
+Files are stored in HDFS. When a file is uploaded into HDFS, it will be split into chunks, called *''block''*. The default size of each block is 64 MB. The last block of the file may be smaller than the default size. 
