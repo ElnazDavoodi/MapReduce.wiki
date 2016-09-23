@@ -16,4 +16,6 @@ Hadoop performs the map reduce on the cluster (cloud cluster). There’s a daemo
 ##Data Redundancy:
 The problem with this system is that if one node fails, a part of data will be missed. Hadoop resolves this problem by making 3 copies of each block and run each on separate node.
 
+![Hadoop_data redundancy](https://cloud.githubusercontent.com/assets/13399252/18801884/8c76dac8-81b3-11e6-8c70-48193574ad4e.png)
+
 
