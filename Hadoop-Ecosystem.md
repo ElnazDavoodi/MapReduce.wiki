@@ -18,4 +18,8 @@ The problem with this system is that if one node fails, a part of data will be m
 
 ![Hadoop_data redundancy](https://cloud.githubusercontent.com/assets/13399252/18801884/8c76dac8-81b3-11e6-8c70-48193574ad4e.png)
 
+##Problem with NameNode:
+
+If NameNode is become inaccessible, there is no way to figure out which block belongs to which file (or what part of the file). One way to solve this problem, is to keep a copy of the NameNode somewhere in the network using NFS, which is a method of mounting a remote disk on the NameNode. Another way is to have two copies of NameNode: *active* and *standby*. Active NameNode works as before; while standby will be used if active NameNode fails.   
+
 
