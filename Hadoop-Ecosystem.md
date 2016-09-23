@@ -11,3 +11,7 @@ Files are stored in HDFS. When a file is uploaded into HDFS, it will be split in
 
 Hadoop performs the map reduce on the cluster (cloud cluster). There’s a daemon, or piece of software, running on each of these *cluster nodes* called the **DataNode**, which takes care of storing the blocks. Each block is processed on one cluster node and all cluster nodes are working in parallel. We need to know which block is running on each cluster node. This is handled by a daemon called the **NameNode**.
 
+![Hadoop cluster](https://cloud.githubusercontent.com/assets/13399252/18801616/deb96e24-81b1-11e6-9ce2-7cee4d5aee3d.png)
+
+
+
