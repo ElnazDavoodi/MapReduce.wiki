@@ -4,7 +4,7 @@ Following shows Hadoop map reduce ecosystem:
 
 The core Hadoop project consists of a way to store data, known as the Hadoop Distributed File System, or HDFS, and a way to process the data, called MapReduce.
 
-#Hadoop Distributed File System (HDFS)
+##Hadoop Distributed File System (HDFS)
 
 Files are stored in HDFS. When a file is uploaded into HDFS, it will be split into chunks, called *''block''*. The default size of each block is 64 MB. The last block of the file may be smaller than the default size. 
 
@@ -13,7 +13,7 @@ Hadoop performs the map reduce on the cluster (cloud cluster). There’s a daemo
 
 ![Hadoop cluster](https://cloud.githubusercontent.com/assets/13399252/18801616/deb96e24-81b1-11e6-9ce2-7cee4d5aee3d.png)
 
-#Data Redundancy:
-The problem with this system is that if one node fails, a part of data will be missed. Hadoop resolves this problem by making 3 copies of each block and 
+##Data Redundancy:
+The problem with this system is that if one node fails, a part of data will be missed. Hadoop resolves this problem by making 3 copies of each block and run each on separate node.
 
 
