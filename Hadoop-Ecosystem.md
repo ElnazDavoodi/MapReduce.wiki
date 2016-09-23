@@ -7,3 +7,7 @@ The core Hadoop project consists of a way to store data, known as the Hadoop Dis
 **Hadoop Distributed File System (HDFS)**
 
 Files are stored in HDFS. When a file is uploaded into HDFS, it will be split into chunks, called *''block''*. The default size of each block is 64 MB. The last block of the file may be smaller than the default size. 
+
+
+Hadoop performs the map reduce on the cluster (cloud cluster). There’s a daemon, or piece of software, running on each of these *cluster nodes* called the **DataNode**, which takes care of storing the blocks. Each block is processed on one cluster node and all cluster nodes are working in parallel. We need to know which block is running on each cluster node. This is handled by a daemon called the **NameNode**.
+
